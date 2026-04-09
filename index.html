@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sharma Spices Export</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Century Gothic", Arial, sans-serif;
+      background: #0a0a0a;
+      color: white;
+      cursor: none;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.8);
+      padding: 15px;
+      text-align: center;
+      z-index: 1000;
+    }
+
+    .navbar a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .navbar a:hover {
+      color: gold;
+    }
+
+    /* CURSOR (CLOVE STYLE) */
+    .cursor {
+      width: 14px;
+      height: 14px;
+      background: #5a2e0c;
+      border-radius: 50%;
+      position: fixed;
+      pointer-events: none;
+      z-index: 999;
+      transform: translate(-50%, -50%);
+    }
+
+    .cursor::after {
+      content: "";
+      position: absolute;
+      width: 6px;
+      height: 10px;
+      background: #3b1f07;
+      border-radius: 50%;
+      top: -6px;
+      left: 4px;
+    }
+
+    /* HERO */
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+                  url('https://images.unsplash.com/photo-1604908176997-431c3f65d7d6');
+      background-size: cover;
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    .hero h1 {
+      font-size: 60px;
+      color: gold;
+      text-shadow: 0 0 20px rgba(255,215,0,0.6);
+    }
+
+    .hero p {
+      color: #ccc;
+      font-size: 20px;
+      max-width: 600px;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 32px;
+      text-shadow: 0 0 10px rgba(255,215,0,0.3);
+    }
+
+    /* ABOUT */
+    .about {
+      text-align: center;
+      max-width: 800px;
+      margin: auto;
+      color: #ccc;
+      line-height: 1.8;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: 0.6s;
+    }
+
+    .about.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* PRODUCTS */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #121212;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: 0.5s;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+      opacity: 0;
+      transform: translateY(40px);
+    }
+
+    .card.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 0 20px rgba(255,165,0,0.4);
+    }
+
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+      text-align: center;
+    }
+
+    .card h3 {
+      color: gold;
+      margin-bottom: 5px;
+    }
+
+    .card p {
+      color: #bbb;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: black;
+      color: #aaa;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="cursor"></div>
+
+<div class="navbar">
+  <a href="index.html">Home</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Sharma Spices Export</h1>
+  <p>Premium Indian spices sourced with purity and exported worldwide with trust, quality, and consistency.</p>
+</div>
+
+<!-- ABOUT -->
+<section>
+  <h2>About Us</h2>
+  <div class="about">
+    Sharma Spices Export supplies high-quality Indian spices globally.  
+    We focus on purity, strong aroma, and reliable export logistics.
+
+    <br><br>
+
+    Our range includes turmeric, cumin, coriander, cloves, cardamom,
+    black pepper, cinnamon, fennel, fenugreek, and mustard seeds.
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section>
+  <h2>Our Products</h2>
+
+  <div class="products">
+
+    <div class="card"><img src="turmeric.jpg"><div class="card-content"><h3>Turmeric</h3><p>High curcumin</p></div></div>
+    <div class="card"><img src="cumin.jpg"><div class="card-content"><h3>Cumin</h3><p>Strong aroma</p></div></div>
+    <div class="card"><img src="coriander.jpg"><div class="card-content"><h3>Coriander</h3><p>Natural seeds</p></div></div>
+    <div class="card"><img src="cloves.jpg"><div class="card-content"><h3>Cloves</h3><p>Premium spice</p></div></div>
+    <div class="card"><img src="cardamom.jpg"><div class="card-content"><h3>Cardamom</h3><p>Rich aroma</p></div></div>
+    <div class="card"><img src="blackpepper.jpg"><div class="card-content"><h3>Black Pepper</h3><p>Bold flavor</p></div></div>
+    <div class="card"><img src="cinnamon.jpg"><div class="card-content"><h3>Cinnamon</h3><p>Premium sticks</p></div></div>
+    <div class="card"><img src="fennel.jpg"><div class="card-content"><h3>Fennel</h3><p>Sweet aroma</p></div></div>
+    <div class="card"><img src="fenugreek.jpg"><div class="card-content"><h3>Fenugreek</h3><p>Natural seeds</p></div></div>
+    <div class="card"><img src="mustard.jpg"><div class="card-content"><h3>Mustard Seeds</h3><p>Strong flavor</p></div></div>
+
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Sharma Spices Export
+</footer>
+
+<script>
+  // CURSOR
+  const cursor = document.querySelector(".cursor");
+  document.addEventListener("mousemove", (e) => {
+    cursor.style.left = e.clientX + "px";
+    cursor.style.top = e.clientY + "px";
+  });
+
+  // SCROLL ANIMATION
+  const elements = document.querySelectorAll(".card, .about");
+
+  window.addEventListener("scroll", () => {
+    elements.forEach(el => {
+      const top = el.getBoundingClientRect().top;
+      if (top < window.innerHeight - 50) {
+        el.classList.add("show");
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
